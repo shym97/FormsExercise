@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+    <html>
+        <head>
+            <title>Survey</title>
+        </head>
+    <body> 
+        <fieldset>
+            <p>Customer Experience Survey</p>
+            <label for="number">Store Number</label>
+            <select name="number" id="number">
+                <optgroup label="Select A Store">
+                    <option value="3109">3109</option>
+                    <option value="2421">2421</option>
+                    <option value="5357">5357</option>
+                </optgroup>
+            </select>
+            <fieldset>
+                <p>When you Visited:</p>
+                <label for="Date Visited">Date Visited</label>
+                <input type="date" id="Date Visited" name="Date Visited"><br>
+                <label for="Time">Time</label>
+                <input type="time" id="Time" name="Time"><br>
+            </fieldset>
+            <form>
+                <label for="fname">Full name:</label>
+                <input type="text" name="fname" placeholder="Name"><br>
+                <label for="email">Email:</label>
+                <input type="email" name="email" placeholder="Email"><br>
+            </form>
+            <form>
+                <fieldset>
+                    <p>How would you rate your level of satisfaction with your visit?</p>
+                    <input type="radio" id="satisfied" name="rating" value="satisfied">
+                    <label for="satisfied">Satisfied</label><br>
+                    <input type="radio" id="neither" name="rating" value="neither">
+                    <label for="neither">Neither Satisfied nor Dissatisfied</label><br>
+                    <input type="radio" id="dissatisfied" name="rating" value="dissatisfied">
+                    <label for="dissatisfied">Dissatisfied</label><br>
+                </fieldset>
+            </form>
+        <p>Tell us about your experience:</p>
+        <textarea name="message" rows="2" columns="20"></textarea><br>
+        <label for="visits">Times visited in the last month</label><br>
+        <input type="number" id="numberInput" name="quantity" min="1" max="30">
+        <form>
+            <input type="checkbox" id="experience" name="experience" value="Experience">
+            <label for="experience">Please check the box if you would be willing to be contacted about your experience</label><br>
+            <input type="reset" value="Reset">
+            <input type="submit" value="Submit">
+        </form>
+        </fieldset>
+    </body>
+</html>
